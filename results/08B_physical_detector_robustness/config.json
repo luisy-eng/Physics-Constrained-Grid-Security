@@ -1,0 +1,54 @@
+{
+  "test_scored": false,
+  "calibration_trajectories": [
+    0,
+    1,
+    2
+  ],
+  "evaluation_trajectories": [
+    3
+  ],
+  "frozen_threshold": 6.15949121533618e-06,
+  "observability_container_hash_matches": false,
+  "operator_equivalence_verified": true,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "background_sigma_MW": [
+    0.0,
+    0.001,
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "extra_sigma_MW": [
+    0.001,
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "calibration_rule": "95th percentile higher, strict greater",
+  "source_hashes": {
+    "ieee14_generated.zip": "4bd1615fb67457b72743a0b4d4f46b4b442f352f96e60b707b40942b8a855bfa",
+    "ieee14_M3_observability_v1.zip": "618681d743069be10b49b8f63b8a60bd87333c20e81bc5eba648e8d7bfb30ee2",
+    "ieee14_M3_non_iterative_v1.zip": "f70411e2fd18f771edd6abad4d4de0cf2384b2169a8ca42b9fe8dbdbb0efac71"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy_version": "2.3.5",
+  "limitations": [
+    "synthetic uncalibrated noise",
+    "one development trajectory",
+    "overlapping windows",
+    "fixed-state parameter perturbations not re-solved power flows",
+    "condition-specific recalibration assumes known benign condition",
+    "missing-mask metrics conditional on availability"
+  ]
+}
