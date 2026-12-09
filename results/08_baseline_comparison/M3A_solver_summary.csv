@@ -1,0 +1,2 @@
+unique_snapshots,original_successes,svd_accepted,combined_accepted,remaining_unresolved,original_condition_number,preconditioned_condition_number,test_scored,detection_qualified
+813,489,722,731,82,111120.58934399154,15.39837831558812,False,False

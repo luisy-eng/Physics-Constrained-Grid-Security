@@ -1,0 +1,8 @@
+model,parameters,MACs,scope
+M1-A,11265,11144,dense layers only
+M1-B,11265,11144,dense layers only
+M1-C,11265,11144,dense layers only
+M1-D,133,132,dense layers only
+M1-E,4289,4256,dense layers only
+M2,22356,22016,dense layers only
+M3-B,0,924,projection only; stored physics constants

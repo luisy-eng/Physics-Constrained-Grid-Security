@@ -1,0 +1,4 @@
+model,workload,seconds
+M1-A,training,5.202397090999966
+M2,training,3.318787823999969
+M3-B,"median batch scoring, 777 windows",0.0006679080000253

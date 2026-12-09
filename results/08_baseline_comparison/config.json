@@ -1,0 +1,23 @@
+{
+  "source_sha256": {
+    "ieee14_M1_supervised_v1.zip": "c95d7e55470e6bed396430f217f365ca202fa93ceb0d55fb6f06617175daeb10",
+    "ieee14_M1_diagnostics_v1.zip": "bb7734dbbfa19be0b618561063da555f3e0ed9aa5e828893534092d511eee32a",
+    "ieee14_M2_normal_only_v1.zip": "f515db04b8d9a85fc2d06cf62bbce3a04a66333592f31b994c4d60dc0d76eefb",
+    "ieee14_M3_non_iterative_v1.zip": "f70411e2fd18f771edd6abad4d4de0cf2384b2169a8ca42b9fe8dbdbb0efac71",
+    "ieee14_M3_solver_diagnostics_v1.zip": "0d35d328eb43041c3155098122dd9bfc80013cf0f2ebe7b91b365ab4df1ed7c4",
+    "ieee14_anomaly_qualification.zip": "b9edaacc693010289d6057e0af045378b07612128b7a68cce823a63169f7ac61"
+  },
+  "test_scored": false,
+  "validation_count": 777,
+  "run_count": 13,
+  "matched_calibration": "clean q95 higher, strict >",
+  "standardized_latency_performed": false,
+  "limitations": [
+    "single validation trajectory",
+    "overlapping windows",
+    "calibration and evaluation share clean validation set",
+    "synthetic near-noiseless clean observations",
+    "M3 uses topology and clean state ground truth",
+    "M3-A unqualified"
+  ]
+}
