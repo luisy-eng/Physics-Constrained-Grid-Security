@@ -1,0 +1,50 @@
+{
+  "test_scored": false,
+  "attack_evaluation": false,
+  "original_anomalies_evaluated": false,
+  "fit_trajectories": [
+    0,
+    1
+  ],
+  "calibration_trajectories": [
+    2
+  ],
+  "development_trajectories": [
+    3
+  ],
+  "reference_counts": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "scored_snapshots": 3,
+  "threshold_rule": "95th percentile higher, strict greater",
+  "source_hashes": {
+    "ieee14_generated.zip": "4bd1615fb67457b72743a0b4d4f46b4b442f352f96e60b707b40942b8a855bfa",
+    "ieee14_M3_observability_v1.zip": "618681d743069be10b49b8f63b8a60bd87333c20e81bc5eba648e8d7bfb30ee2",
+    "ieee14_M3_non_iterative_v1.zip": "f70411e2fd18f771edd6abad4d4de0cf2384b2169a8ca42b9fe8dbdbb0efac71",
+    "ieee14_anomaly_qualification.zip": "b9edaacc693010289d6057e0af045378b07612128b7a68cce823a63169f7ac61"
+  },
+  "observability_hash_matches": false,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy_version": "2.3.5",
+  "limitations": [
+    "synthetic noise and parameter mismatch",
+    "one reused development trajectory",
+    "overlapping windows",
+    "condition-specific calibration and masks assume benign representative data",
+    "shared covariance is heuristic",
+    "anchor-only perturbations applied per window",
+    "no real attacks"
+  ]
+}
