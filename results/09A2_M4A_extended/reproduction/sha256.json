@@ -1,0 +1,13 @@
+{
+  "anchor_results.csv": "4ef7461ad632be1bbee2ab893ef5aba9f97977fc08cabcb7b3b6a6712163a193",
+  "config.json": "7ca36620bf2ccbe230ca91f23b32f33e981c41bbfaf96379910497ea8730c735",
+  "covariance_counts.csv": "c3bb013058959dc728969f76e261994f377b7af2be1fff46f761eeb162ee91ff",
+  "missing_results.csv": "a908ca4d5df7bf2b3a221bf1c9c640d3863ec376aa96c0eb8a887701819bf8f2",
+  "model.npz": "1635b47ec4dbf11191ee84403b5f175c2ce19c9f97ebec268cf97054bfeb61aa",
+  "original_anomalies.csv": "726ec2c37d24e2f14f6593bfea1e6325291c117b67b1767d3cf3101b31dd8b58",
+  "original_predictions.csv": "aac8102c75e44c2555ddae4329a88ebb6df47039e797c0fd3585c8a77255e633",
+  "parameter_results.csv": "c0218ada08e54d8e93a3e860855ce9175264879d1c7f84c1c337bba785f8a732",
+  "reference_summary.csv": "d939a77f8e9fb6e7605271b7bb1708a9f918f3d35251ad3e647c1a26e9c17cec",
+  "reference_sweep.csv": "88fe59835b9dea4bae71787b42283a7d49ab9975fedbc1a0ca80fac6ce788764",
+  "timing.csv": "f3c8af59a9c9f1c5eeb7f1c34ee55dca0a9aa4da21ad59867068dc96cbf0397f"
+}
