@@ -1,0 +1,74 @@
+method,test,status,detail
+Both,Checksum: IEEE14_ACOPF_ground_truth.csv,PASS,
+Both,Checksum: IEEE14_ACOPF_measurements.csv,PASS,
+Both,Checksum: IEEE14_ACOPF_snapshots.csv,PASS,
+Both,Checksum: IEEE14_ACOPF_validation.csv,PASS,
+Both,Checksum: IEEE14_ACPF_ground_truth.csv,PASS,
+Both,Checksum: IEEE14_ACPF_measurements.csv,PASS,
+Both,Checksum: IEEE14_ACPF_snapshots.csv,PASS,
+Both,Checksum: IEEE14_ACPF_validation.csv,PASS,
+Both,Checksum: README.md,PASS,
+Both,Checksum: benchmark_network.json,PASS,
+Both,Checksum: feature_dictionary.csv,PASS,
+Both,Checksum: generation_config.json,PASS,
+Both,Checksum: generation_summary.csv,PASS,
+Both,Feature dictionary,PASS,
+Both,33 x 4 schema,PASS,
+ACPF,measurements unique keys,PASS,
+ACPF,snapshots unique keys,PASS,
+ACPF,ground_truth unique keys,PASS,
+ACPF,validation unique keys,PASS,
+ACPF,Feature order,PASS,
+ACPF,windows finite and nonempty,PASS,"(1425, 134)"
+ACPF,snapshots finite and nonempty,PASS,"(1440, 35)"
+ACPF,Accepted records aligned,PASS,
+ACPF,Acceptance policy,PASS,
+ACPF,Attempt coverage,PASS,
+ACPF,Trajectory 0 time grid,PASS,
+ACPF,Trajectory 1 time grid,PASS,
+ACPF,Trajectory 2 time grid,PASS,
+ACPF,Trajectory 3 time grid,PASS,
+ACPF,Trajectory 4 time grid,PASS,
+ACPF,All complete windows present,PASS,1425
+ACPF,Window values match source,PASS,
+ACOPF,measurements unique keys,PASS,
+ACOPF,snapshots unique keys,PASS,
+ACOPF,ground_truth unique keys,PASS,
+ACOPF,validation unique keys,PASS,
+ACOPF,Feature order,PASS,
+ACOPF,windows finite and nonempty,PASS,"(1303, 134)"
+ACOPF,snapshots finite and nonempty,PASS,"(1375, 35)"
+ACOPF,Accepted records aligned,PASS,
+ACOPF,Acceptance policy,PASS,
+ACOPF,Attempt coverage,PASS,
+ACOPF,Trajectory 0 time grid,PASS,
+ACOPF,Trajectory 1 time grid,PASS,
+ACOPF,Trajectory 2 time grid,PASS,
+ACOPF,Trajectory 3 time grid,PASS,
+ACOPF,Trajectory 4 time grid,PASS,
+ACOPF,All complete windows present,PASS,1303
+ACOPF,Window values match source,PASS,
+ACPF,Bus complex power conservation,PASS,2.4443071063897034e-08
+ACPF,Branch losses nonnegative,PASS,-5.684341886080802e-14
+ACPF,System active balance,PASS,1.4095519418333424e-08
+ACPF,Snapshot agrees with ground truth,PASS,0.0
+ACOPF,Bus complex power conservation,PASS,9.885874008718654e-05
+ACOPF,Branch losses nonnegative,PASS,-4.263256414560601e-14
+ACOPF,System active balance,PASS,2.5280883576783708e-05
+ACOPF,Snapshot agrees with ground truth,PASS,0.0
+ACPF,Voltage violation flags agree,PASS,
+ACPF,Voltage feasibility,REVIEW,100.0% accepted snapshots violate limits
+ACPF,Operational acceptance,REVIEW,0.0% of attempted states; recorded flags are not independent equipment certification
+ACOPF,Voltage violation flags agree,PASS,
+ACOPF,Accepted voltages within limits,PASS,
+ACOPF,Operational acceptance,REVIEW,95.5% of attempted states; recorded flags are not independent equipment certification
+ACPF,Numerical diversity,REVIEW,"30 varying features, standardized numerical rank 28; near-constant: ['Flow_7_8', 'Inj_7', 'Inj_8']"
+ACPF,Empirical realism,REVIEW,Requires independent real demand/measurement records; synthetic daily profiles and fixed topology cannot establish real-world representativeness.
+ACOPF,Numerical diversity,REVIEW,"32 varying features, standardized numerical rank 32; near-constant: ['Inj_7']"
+ACOPF,Empirical realism,REVIEW,Requires independent real demand/measurement records; synthetic daily profiles and fixed topology cannot establish real-world representativeness.
+ACPF,Trajectory split disjoint,PASS,
+ACPF,Finite nonempty normalized tensors,PASS,"{'train': (855, 4, 33), 'validation': (285, 4, 33), 'test': (285, 4, 33)}"
+ACPF,Persistence baseline,REVIEW,Overall MAE 0.2857 MW; held-out trajectory 4
+ACOPF,Trajectory split disjoint,PASS,
+ACOPF,Finite nonempty normalized tensors,PASS,"{'train': (781, 4, 33), 'validation': (259, 4, 33), 'test': (263, 4, 33)}"
+ACOPF,Persistence baseline,REVIEW,Overall MAE 0.2079 MW; held-out trajectory 4
