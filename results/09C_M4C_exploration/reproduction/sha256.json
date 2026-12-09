@@ -1,0 +1,18 @@
+{
+  "C2_seed42.pt": "a9e7fae70f7503ea425e84367030c775e5f62309597327313fe7a14467f662c3",
+  "C2_seed43.pt": "491b141fb57619be9bda6357ace2e098cc7cb4f4c0eae2ec669a95aa3b75e233",
+  "C2_seed44.pt": "1bee54052386817ff05248c96a0b5ce51819a5d89e4216d9facc38feaa0eebcf",
+  "C3_seed42.pt": "5f557cdf350fb39c1d642f3be6cde41f71d0975943390c19f66a7ba7a09c0c3f",
+  "C3_seed43.pt": "72ad8a7e87bd43eb5a81ac7ae1fbd4ebce10137a7656967f7d33ccb7deeb0f43",
+  "C3_seed44.pt": "a5ba3a67de5beea8312fa7563c010cf8ecc5b1495abd94622d60b4e5e611089e",
+  "benign_ramps.csv": "49983a48d4aa7d85471798963ee4f8fc7f5cee536d7b7e35a6bd69b18a12b6ab",
+  "config.json": "0709d2fa3f976bb4443e67f4bba32ae051b8cda3d372929595d671fe9c81a2bd",
+  "forecast.csv": "d63b6b3aa1b0e141c92a1aa6cd30e3dcd38b6fa06f3800cb439e05fd84da5322",
+  "noise_results.csv": "c0f1bda7f32ac98a57addd4c6845855148754fc144a3393281395e690dbaba32",
+  "noise_summary.csv": "612d351c07d05b47a2119436f28b6be47ec61ba75ffd2c305bcf1fe85357138d",
+  "original_metrics.csv": "fea2376513c9199bbe033610f71a16e3c0bcddbf5677113c1694b3f6f034804a",
+  "original_predictions.csv": "d880dc662d5fcd4ff19ba4fb57881c9246618cfddced3c3e6686d4fc29660cd5",
+  "physical_config.npz": "efe2fa89296a52dfc91fc58f524643b47caf322ad34fb2fb01c03d71aa4079f8",
+  "timing.csv": "a9b87ccf7388fbc813eb7b39632b6914f9ab4542565ab39e721c9ca138f5d48d",
+  "training_history.csv": "89221afd599f9cf0159fca87633b50abf2d222bf8c8e202da6874b205d258291"
+}
