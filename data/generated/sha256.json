@@ -1,0 +1,15 @@
+{
+  "IEEE14_ACOPF_ground_truth.csv": "8d6fe07fec1a9ef6a932d351bdaa2bbfdd3f41cf647852e579e6d3d8537c2960",
+  "IEEE14_ACOPF_measurements.csv": "10f13e3bfae266f315f58e16ff56dbfcd402549fb71b550c2127db1fbe1e8e16",
+  "IEEE14_ACOPF_snapshots.csv": "2c2488ae26303aa210ce39a0e403d3b1736e3076eca5c2dd8058244c8edaefe9",
+  "IEEE14_ACOPF_validation.csv": "4665b76f1915f816b407200cf4ac73e0041cea14675190e18a000a20ff2428b0",
+  "IEEE14_ACPF_ground_truth.csv": "ffaf721caad98e5c03604b5875e7220d70bab050cfdafe00b07ae95efe29aad0",
+  "IEEE14_ACPF_measurements.csv": "ec0ca561c2288902939260999b69f146c4bc63b0f8bb0c1c52f417fc474351bd",
+  "IEEE14_ACPF_snapshots.csv": "e1f3c8f95635838d7cc005e4daf18904a9c6128c65cb627c6754147ad014e84d",
+  "IEEE14_ACPF_validation.csv": "b25643e3994ec7f214ddf2018d7ec958ada44a303a3f2804af7a5eed8793713a",
+  "README.md": "ec3239ddf9e20f6c468acfc3cda33a75243ac616bc6359aa0a3b1d5efae08dc5",
+  "benchmark_network.json": "fbaaa89c5dfb519a0e435c2745cfc671d955460d18db60b18fcaaf016afd4615",
+  "feature_dictionary.csv": "a19199b8cdda4c5a3fe9a0466f87f1aa635c1bb0ac565140f5bc19d8958a0ced",
+  "generation_config.json": "26e4e72baeec33ac189cc141b6439e8047beb2a7c6a720959aa10db2bcc9dcb1",
+  "generation_summary.csv": "1c03398951d5f46dd77394b19d6c6eba5b64dedd4ac1c8bef867b0d3cc7ac5e8"
+}

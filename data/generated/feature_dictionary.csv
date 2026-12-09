@@ -1,0 +1,133 @@
+feature,base_feature,lag_steps,lag_minutes,unit,description
+Flow_1_2_t-3,Flow_1_2,3,15,MW,Signed active power entering branch from bus 1 toward bus 2 at reference terminal
+Flow_1_5_t-3,Flow_1_5,3,15,MW,Signed active power entering branch from bus 1 toward bus 5 at reference terminal
+Flow_2_3_t-3,Flow_2_3,3,15,MW,Signed active power entering branch from bus 2 toward bus 3 at reference terminal
+Flow_2_4_t-3,Flow_2_4,3,15,MW,Signed active power entering branch from bus 2 toward bus 4 at reference terminal
+Flow_2_5_t-3,Flow_2_5,3,15,MW,Signed active power entering branch from bus 2 toward bus 5 at reference terminal
+Flow_3_4_t-3,Flow_3_4,3,15,MW,Signed active power entering branch from bus 3 toward bus 4 at reference terminal
+Flow_4_5_t-3,Flow_4_5,3,15,MW,Signed active power entering branch from bus 4 toward bus 5 at reference terminal
+Flow_4_7_t-3,Flow_4_7,3,15,MW,Signed active power entering branch from bus 4 toward bus 7 at reference terminal
+Flow_4_9_t-3,Flow_4_9,3,15,MW,Signed active power entering branch from bus 4 toward bus 9 at reference terminal
+Flow_5_6_t-3,Flow_5_6,3,15,MW,Signed active power entering branch from bus 5 toward bus 6 at reference terminal
+Flow_6_11_t-3,Flow_6_11,3,15,MW,Signed active power entering branch from bus 6 toward bus 11 at reference terminal
+Flow_6_12_t-3,Flow_6_12,3,15,MW,Signed active power entering branch from bus 6 toward bus 12 at reference terminal
+Flow_6_13_t-3,Flow_6_13,3,15,MW,Signed active power entering branch from bus 6 toward bus 13 at reference terminal
+Flow_7_8_t-3,Flow_7_8,3,15,MW,Signed active power entering branch from bus 7 toward bus 8 at reference terminal
+Flow_7_9_t-3,Flow_7_9,3,15,MW,Signed active power entering branch from bus 7 toward bus 9 at reference terminal
+Flow_9_10_t-3,Flow_9_10,3,15,MW,Signed active power entering branch from bus 9 toward bus 10 at reference terminal
+Flow_9_14_t-3,Flow_9_14,3,15,MW,Signed active power entering branch from bus 9 toward bus 14 at reference terminal
+Flow_10_11_t-3,Flow_10_11,3,15,MW,Signed active power entering branch from bus 10 toward bus 11 at reference terminal
+Flow_12_13_t-3,Flow_12_13,3,15,MW,Signed active power entering branch from bus 12 toward bus 13 at reference terminal
+Flow_13_14_t-3,Flow_13_14,3,15,MW,Signed active power entering branch from bus 13 toward bus 14 at reference terminal
+Inj_2_t-3,Inj_2,3,15,MW,"Net active power injection at bus 2 (generation minus consumption, including modeled shunt)"
+Inj_3_t-3,Inj_3,3,15,MW,"Net active power injection at bus 3 (generation minus consumption, including modeled shunt)"
+Inj_4_t-3,Inj_4,3,15,MW,"Net active power injection at bus 4 (generation minus consumption, including modeled shunt)"
+Inj_5_t-3,Inj_5,3,15,MW,"Net active power injection at bus 5 (generation minus consumption, including modeled shunt)"
+Inj_6_t-3,Inj_6,3,15,MW,"Net active power injection at bus 6 (generation minus consumption, including modeled shunt)"
+Inj_7_t-3,Inj_7,3,15,MW,"Net active power injection at bus 7 (generation minus consumption, including modeled shunt)"
+Inj_8_t-3,Inj_8,3,15,MW,"Net active power injection at bus 8 (generation minus consumption, including modeled shunt)"
+Inj_9_t-3,Inj_9,3,15,MW,"Net active power injection at bus 9 (generation minus consumption, including modeled shunt)"
+Inj_10_t-3,Inj_10,3,15,MW,"Net active power injection at bus 10 (generation minus consumption, including modeled shunt)"
+Inj_11_t-3,Inj_11,3,15,MW,"Net active power injection at bus 11 (generation minus consumption, including modeled shunt)"
+Inj_12_t-3,Inj_12,3,15,MW,"Net active power injection at bus 12 (generation minus consumption, including modeled shunt)"
+Inj_13_t-3,Inj_13,3,15,MW,"Net active power injection at bus 13 (generation minus consumption, including modeled shunt)"
+Inj_14_t-3,Inj_14,3,15,MW,"Net active power injection at bus 14 (generation minus consumption, including modeled shunt)"
+Flow_1_2_t-2,Flow_1_2,2,10,MW,Signed active power entering branch from bus 1 toward bus 2 at reference terminal
+Flow_1_5_t-2,Flow_1_5,2,10,MW,Signed active power entering branch from bus 1 toward bus 5 at reference terminal
+Flow_2_3_t-2,Flow_2_3,2,10,MW,Signed active power entering branch from bus 2 toward bus 3 at reference terminal
+Flow_2_4_t-2,Flow_2_4,2,10,MW,Signed active power entering branch from bus 2 toward bus 4 at reference terminal
+Flow_2_5_t-2,Flow_2_5,2,10,MW,Signed active power entering branch from bus 2 toward bus 5 at reference terminal
+Flow_3_4_t-2,Flow_3_4,2,10,MW,Signed active power entering branch from bus 3 toward bus 4 at reference terminal
+Flow_4_5_t-2,Flow_4_5,2,10,MW,Signed active power entering branch from bus 4 toward bus 5 at reference terminal
+Flow_4_7_t-2,Flow_4_7,2,10,MW,Signed active power entering branch from bus 4 toward bus 7 at reference terminal
+Flow_4_9_t-2,Flow_4_9,2,10,MW,Signed active power entering branch from bus 4 toward bus 9 at reference terminal
+Flow_5_6_t-2,Flow_5_6,2,10,MW,Signed active power entering branch from bus 5 toward bus 6 at reference terminal
+Flow_6_11_t-2,Flow_6_11,2,10,MW,Signed active power entering branch from bus 6 toward bus 11 at reference terminal
+Flow_6_12_t-2,Flow_6_12,2,10,MW,Signed active power entering branch from bus 6 toward bus 12 at reference terminal
+Flow_6_13_t-2,Flow_6_13,2,10,MW,Signed active power entering branch from bus 6 toward bus 13 at reference terminal
+Flow_7_8_t-2,Flow_7_8,2,10,MW,Signed active power entering branch from bus 7 toward bus 8 at reference terminal
+Flow_7_9_t-2,Flow_7_9,2,10,MW,Signed active power entering branch from bus 7 toward bus 9 at reference terminal
+Flow_9_10_t-2,Flow_9_10,2,10,MW,Signed active power entering branch from bus 9 toward bus 10 at reference terminal
+Flow_9_14_t-2,Flow_9_14,2,10,MW,Signed active power entering branch from bus 9 toward bus 14 at reference terminal
+Flow_10_11_t-2,Flow_10_11,2,10,MW,Signed active power entering branch from bus 10 toward bus 11 at reference terminal
+Flow_12_13_t-2,Flow_12_13,2,10,MW,Signed active power entering branch from bus 12 toward bus 13 at reference terminal
+Flow_13_14_t-2,Flow_13_14,2,10,MW,Signed active power entering branch from bus 13 toward bus 14 at reference terminal
+Inj_2_t-2,Inj_2,2,10,MW,"Net active power injection at bus 2 (generation minus consumption, including modeled shunt)"
+Inj_3_t-2,Inj_3,2,10,MW,"Net active power injection at bus 3 (generation minus consumption, including modeled shunt)"
+Inj_4_t-2,Inj_4,2,10,MW,"Net active power injection at bus 4 (generation minus consumption, including modeled shunt)"
+Inj_5_t-2,Inj_5,2,10,MW,"Net active power injection at bus 5 (generation minus consumption, including modeled shunt)"
+Inj_6_t-2,Inj_6,2,10,MW,"Net active power injection at bus 6 (generation minus consumption, including modeled shunt)"
+Inj_7_t-2,Inj_7,2,10,MW,"Net active power injection at bus 7 (generation minus consumption, including modeled shunt)"
+Inj_8_t-2,Inj_8,2,10,MW,"Net active power injection at bus 8 (generation minus consumption, including modeled shunt)"
+Inj_9_t-2,Inj_9,2,10,MW,"Net active power injection at bus 9 (generation minus consumption, including modeled shunt)"
+Inj_10_t-2,Inj_10,2,10,MW,"Net active power injection at bus 10 (generation minus consumption, including modeled shunt)"
+Inj_11_t-2,Inj_11,2,10,MW,"Net active power injection at bus 11 (generation minus consumption, including modeled shunt)"
+Inj_12_t-2,Inj_12,2,10,MW,"Net active power injection at bus 12 (generation minus consumption, including modeled shunt)"
+Inj_13_t-2,Inj_13,2,10,MW,"Net active power injection at bus 13 (generation minus consumption, including modeled shunt)"
+Inj_14_t-2,Inj_14,2,10,MW,"Net active power injection at bus 14 (generation minus consumption, including modeled shunt)"
+Flow_1_2_t-1,Flow_1_2,1,5,MW,Signed active power entering branch from bus 1 toward bus 2 at reference terminal
+Flow_1_5_t-1,Flow_1_5,1,5,MW,Signed active power entering branch from bus 1 toward bus 5 at reference terminal
+Flow_2_3_t-1,Flow_2_3,1,5,MW,Signed active power entering branch from bus 2 toward bus 3 at reference terminal
+Flow_2_4_t-1,Flow_2_4,1,5,MW,Signed active power entering branch from bus 2 toward bus 4 at reference terminal
+Flow_2_5_t-1,Flow_2_5,1,5,MW,Signed active power entering branch from bus 2 toward bus 5 at reference terminal
+Flow_3_4_t-1,Flow_3_4,1,5,MW,Signed active power entering branch from bus 3 toward bus 4 at reference terminal
+Flow_4_5_t-1,Flow_4_5,1,5,MW,Signed active power entering branch from bus 4 toward bus 5 at reference terminal
+Flow_4_7_t-1,Flow_4_7,1,5,MW,Signed active power entering branch from bus 4 toward bus 7 at reference terminal
+Flow_4_9_t-1,Flow_4_9,1,5,MW,Signed active power entering branch from bus 4 toward bus 9 at reference terminal
+Flow_5_6_t-1,Flow_5_6,1,5,MW,Signed active power entering branch from bus 5 toward bus 6 at reference terminal
+Flow_6_11_t-1,Flow_6_11,1,5,MW,Signed active power entering branch from bus 6 toward bus 11 at reference terminal
+Flow_6_12_t-1,Flow_6_12,1,5,MW,Signed active power entering branch from bus 6 toward bus 12 at reference terminal
+Flow_6_13_t-1,Flow_6_13,1,5,MW,Signed active power entering branch from bus 6 toward bus 13 at reference terminal
+Flow_7_8_t-1,Flow_7_8,1,5,MW,Signed active power entering branch from bus 7 toward bus 8 at reference terminal
+Flow_7_9_t-1,Flow_7_9,1,5,MW,Signed active power entering branch from bus 7 toward bus 9 at reference terminal
+Flow_9_10_t-1,Flow_9_10,1,5,MW,Signed active power entering branch from bus 9 toward bus 10 at reference terminal
+Flow_9_14_t-1,Flow_9_14,1,5,MW,Signed active power entering branch from bus 9 toward bus 14 at reference terminal
+Flow_10_11_t-1,Flow_10_11,1,5,MW,Signed active power entering branch from bus 10 toward bus 11 at reference terminal
+Flow_12_13_t-1,Flow_12_13,1,5,MW,Signed active power entering branch from bus 12 toward bus 13 at reference terminal
+Flow_13_14_t-1,Flow_13_14,1,5,MW,Signed active power entering branch from bus 13 toward bus 14 at reference terminal
+Inj_2_t-1,Inj_2,1,5,MW,"Net active power injection at bus 2 (generation minus consumption, including modeled shunt)"
+Inj_3_t-1,Inj_3,1,5,MW,"Net active power injection at bus 3 (generation minus consumption, including modeled shunt)"
+Inj_4_t-1,Inj_4,1,5,MW,"Net active power injection at bus 4 (generation minus consumption, including modeled shunt)"
+Inj_5_t-1,Inj_5,1,5,MW,"Net active power injection at bus 5 (generation minus consumption, including modeled shunt)"
+Inj_6_t-1,Inj_6,1,5,MW,"Net active power injection at bus 6 (generation minus consumption, including modeled shunt)"
+Inj_7_t-1,Inj_7,1,5,MW,"Net active power injection at bus 7 (generation minus consumption, including modeled shunt)"
+Inj_8_t-1,Inj_8,1,5,MW,"Net active power injection at bus 8 (generation minus consumption, including modeled shunt)"
+Inj_9_t-1,Inj_9,1,5,MW,"Net active power injection at bus 9 (generation minus consumption, including modeled shunt)"
+Inj_10_t-1,Inj_10,1,5,MW,"Net active power injection at bus 10 (generation minus consumption, including modeled shunt)"
+Inj_11_t-1,Inj_11,1,5,MW,"Net active power injection at bus 11 (generation minus consumption, including modeled shunt)"
+Inj_12_t-1,Inj_12,1,5,MW,"Net active power injection at bus 12 (generation minus consumption, including modeled shunt)"
+Inj_13_t-1,Inj_13,1,5,MW,"Net active power injection at bus 13 (generation minus consumption, including modeled shunt)"
+Inj_14_t-1,Inj_14,1,5,MW,"Net active power injection at bus 14 (generation minus consumption, including modeled shunt)"
+Flow_1_2_t-0,Flow_1_2,0,0,MW,Signed active power entering branch from bus 1 toward bus 2 at reference terminal
+Flow_1_5_t-0,Flow_1_5,0,0,MW,Signed active power entering branch from bus 1 toward bus 5 at reference terminal
+Flow_2_3_t-0,Flow_2_3,0,0,MW,Signed active power entering branch from bus 2 toward bus 3 at reference terminal
+Flow_2_4_t-0,Flow_2_4,0,0,MW,Signed active power entering branch from bus 2 toward bus 4 at reference terminal
+Flow_2_5_t-0,Flow_2_5,0,0,MW,Signed active power entering branch from bus 2 toward bus 5 at reference terminal
+Flow_3_4_t-0,Flow_3_4,0,0,MW,Signed active power entering branch from bus 3 toward bus 4 at reference terminal
+Flow_4_5_t-0,Flow_4_5,0,0,MW,Signed active power entering branch from bus 4 toward bus 5 at reference terminal
+Flow_4_7_t-0,Flow_4_7,0,0,MW,Signed active power entering branch from bus 4 toward bus 7 at reference terminal
+Flow_4_9_t-0,Flow_4_9,0,0,MW,Signed active power entering branch from bus 4 toward bus 9 at reference terminal
+Flow_5_6_t-0,Flow_5_6,0,0,MW,Signed active power entering branch from bus 5 toward bus 6 at reference terminal
+Flow_6_11_t-0,Flow_6_11,0,0,MW,Signed active power entering branch from bus 6 toward bus 11 at reference terminal
+Flow_6_12_t-0,Flow_6_12,0,0,MW,Signed active power entering branch from bus 6 toward bus 12 at reference terminal
+Flow_6_13_t-0,Flow_6_13,0,0,MW,Signed active power entering branch from bus 6 toward bus 13 at reference terminal
+Flow_7_8_t-0,Flow_7_8,0,0,MW,Signed active power entering branch from bus 7 toward bus 8 at reference terminal
+Flow_7_9_t-0,Flow_7_9,0,0,MW,Signed active power entering branch from bus 7 toward bus 9 at reference terminal
+Flow_9_10_t-0,Flow_9_10,0,0,MW,Signed active power entering branch from bus 9 toward bus 10 at reference terminal
+Flow_9_14_t-0,Flow_9_14,0,0,MW,Signed active power entering branch from bus 9 toward bus 14 at reference terminal
+Flow_10_11_t-0,Flow_10_11,0,0,MW,Signed active power entering branch from bus 10 toward bus 11 at reference terminal
+Flow_12_13_t-0,Flow_12_13,0,0,MW,Signed active power entering branch from bus 12 toward bus 13 at reference terminal
+Flow_13_14_t-0,Flow_13_14,0,0,MW,Signed active power entering branch from bus 13 toward bus 14 at reference terminal
+Inj_2_t-0,Inj_2,0,0,MW,"Net active power injection at bus 2 (generation minus consumption, including modeled shunt)"
+Inj_3_t-0,Inj_3,0,0,MW,"Net active power injection at bus 3 (generation minus consumption, including modeled shunt)"
+Inj_4_t-0,Inj_4,0,0,MW,"Net active power injection at bus 4 (generation minus consumption, including modeled shunt)"
+Inj_5_t-0,Inj_5,0,0,MW,"Net active power injection at bus 5 (generation minus consumption, including modeled shunt)"
+Inj_6_t-0,Inj_6,0,0,MW,"Net active power injection at bus 6 (generation minus consumption, including modeled shunt)"
+Inj_7_t-0,Inj_7,0,0,MW,"Net active power injection at bus 7 (generation minus consumption, including modeled shunt)"
+Inj_8_t-0,Inj_8,0,0,MW,"Net active power injection at bus 8 (generation minus consumption, including modeled shunt)"
+Inj_9_t-0,Inj_9,0,0,MW,"Net active power injection at bus 9 (generation minus consumption, including modeled shunt)"
+Inj_10_t-0,Inj_10,0,0,MW,"Net active power injection at bus 10 (generation minus consumption, including modeled shunt)"
+Inj_11_t-0,Inj_11,0,0,MW,"Net active power injection at bus 11 (generation minus consumption, including modeled shunt)"
+Inj_12_t-0,Inj_12,0,0,MW,"Net active power injection at bus 12 (generation minus consumption, including modeled shunt)"
+Inj_13_t-0,Inj_13,0,0,MW,"Net active power injection at bus 13 (generation minus consumption, including modeled shunt)"
+Inj_14_t-0,Inj_14,0,0,MW,"Net active power injection at bus 14 (generation minus consumption, including modeled shunt)"

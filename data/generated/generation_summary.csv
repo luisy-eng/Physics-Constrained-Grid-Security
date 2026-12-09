@@ -1,0 +1,3 @@
+method,attempts,accepted_snapshots,windows,physical_rate,operational_rate
+ACPF,1440,1440,1425,1.0,0.0
+ACOPF,1440,1375,1303,0.9548611111111112,0.9548611111111112
