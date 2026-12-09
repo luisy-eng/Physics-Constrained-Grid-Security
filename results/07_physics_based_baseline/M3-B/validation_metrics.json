@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.9845559845559846,
+  "precision": 0.9773584905660377,
+  "recall": 1.0,
+  "f1": 0.9885496183206107,
+  "auroc": 1.0,
+  "average_precision": 1.0,
+  "balanced_accuracy": 0.9768339768339769,
+  "false_positive_rate": 0.04633204633204633,
+  "tn": 247.0,
+  "fp": 12.0,
+  "fn": 0.0,
+  "tp": 518.0
+}

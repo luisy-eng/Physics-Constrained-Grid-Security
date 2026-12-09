@@ -1,0 +1,11 @@
+{
+  "timing.csv": "c6b84bfe6ba9a93e71493fe7db52308f4f7a5a524905b6225a8d7659f257c883",
+  "training_curvature_audit.csv": "c4e8593107ff0f7f24636391389164893f8ba6944fca92378e3a4e650c899b27",
+  "training_projection_audit.csv": "e4e73cfc0ae1f5e9d373d4414bb525febd5a41203d6871ce57ee73a88d0638e6",
+  "validation_predictions.csv": "7f631c12b70954836f5f755c9a0c3aab1e103ca37fd1d89451d22b3fd99cf33f",
+  "config.json": "4595fc4e527bfd75b05958a70f02b6b212728f88f335a1149807eecf5c88c360",
+  "validation_scenarios.csv": "87fe413ea6cb95de09d567616d9392d6512608e82021b6ba346c8efca4494b91",
+  "projection_model.npz": "f5ac643bc213e49765b3aab42d7f5319268775b5cf8eddb2dcd0f4515b8157d8",
+  "paired_summary.csv": "ce5ee9d0c15c2d5af83590891944f35819d0f0345bc844df17a58bb13b5bb587",
+  "validation_metrics.json": "162e9af1d231eca7038e35a680681d0830d1cd67f0f23878f0862fd571d066d0"
+}
