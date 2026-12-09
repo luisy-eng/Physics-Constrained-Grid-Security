@@ -1,0 +1,4 @@
+scenario,samples,positive_rate,mean_score
+clean,259,0.04633204633204633,0.054944534
+measurement_uncertainty,259,0.06177606177606178,0.05733164
+reduced_precision,259,0.0694980694980695,0.057751562
