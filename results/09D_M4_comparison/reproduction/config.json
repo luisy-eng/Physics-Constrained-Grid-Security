@@ -1,0 +1,56 @@
+{
+  "fit": [
+    0,
+    1
+  ],
+  "calibration": [
+    2
+  ],
+  "development": [
+    3,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "reserved": [
+    4
+  ],
+  "test_scored": false,
+  "attacks_evaluated": false,
+  "score_index": 3,
+  "noise_seeds": [
+    42,
+    43,
+    44
+  ],
+  "model_seeds": [
+    42,
+    43,
+    44
+  ],
+  "source_hashes": {
+    "ieee14_generated.zip": "4bd1615fb67457b72743a0b4d4f46b4b442f352f96e60b707b40942b8a855bfa",
+    "ieee14_M3_observability_v1.zip": "48d49f741a6129814eb153f27b948d550b97fb9b4c72c417a1d69152a517a660",
+    "ieee14_M3_non_iterative_v1.zip": "f70411e2fd18f771edd6abad4d4de0cf2384b2169a8ca42b9fe8dbdbb0efac71",
+    "ieee14_M4A_extended_reproduction_v1.zip": "e8dce83782671d3be95c758753354195cd096723966ba34f2c400fad5816ef74",
+    "ieee14_M4B_reproduction_v1.zip": "3c9d9c6ce80ec8458407dbcbbd2ea1978b422239e44ad8e35baa6040eda2ecc8",
+    "ieee14_M4C_reproduction_v1.zip": "34e7b520b33b8642e1e86b93c1a5d5abf4e6ce56e2d95fd14f4eb007592cf8a9",
+    "ieee14_M4C_temporal_reproduction_v1.zip": "4cc6dd7801073883f52c26f639dd6942a44be31f31b76fd739b93a0e121dad36"
+  },
+  "observability_hash_matches": true,
+  "threshold": "95th percentile higher; strict greater",
+  "new_windows": 1502,
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.4.6",
+  "limitations": [
+    "same simulated grid",
+    "overlapping windows",
+    "condition-specific calibration assumes known benign noise",
+    "only final-snapshot random corruption",
+    "timing physical score only"
+  ]
+}
