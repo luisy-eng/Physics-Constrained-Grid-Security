@@ -1,0 +1,56 @@
+test,status,detail
+ieee14_labeled_pilot_v1.zip: measurements.csv checksum,PASS,
+ieee14_labeled_pilot_v1.zip: summary.csv checksum,PASS,
+ieee14_labeled_pilot_v1.zip: config.json checksum,PASS,
+ieee14_labeled_pilot_v1.zip: labels.csv checksum,PASS,
+ieee14_labeled_pilot_v1.zip: README.md checksum,PASS,
+ieee14_generated.zip: IEEE14_ACOPF_ground_truth.csv checksum,PASS,
+ieee14_generated.zip: IEEE14_ACOPF_measurements.csv checksum,PASS,
+ieee14_generated.zip: IEEE14_ACOPF_snapshots.csv checksum,PASS,
+ieee14_generated.zip: IEEE14_ACOPF_validation.csv checksum,PASS,
+ieee14_generated.zip: IEEE14_ACPF_ground_truth.csv checksum,PASS,
+ieee14_generated.zip: IEEE14_ACPF_measurements.csv checksum,PASS,
+ieee14_generated.zip: IEEE14_ACPF_snapshots.csv checksum,PASS,
+ieee14_generated.zip: IEEE14_ACPF_validation.csv checksum,PASS,
+ieee14_generated.zip: README.md checksum,PASS,
+ieee14_generated.zip: benchmark_network.json checksum,PASS,
+ieee14_generated.zip: feature_dictionary.csv checksum,PASS,
+ieee14_generated.zip: generation_config.json checksum,PASS,
+ieee14_generated.zip: generation_summary.csv checksum,PASS,
+Source archive identity,PASS,
+Source method,PASS,
+Feature schema,PASS,
+Temporal configuration,PASS,
+Unique identifiers,PASS,
+Matching ID sets,PASS,
+Finite electrical values,PASS,
+Frozen split configuration,PASS,
+Scenario legend,PASS,
+Scenario metadata,PASS,
+Source coverage,PASS,
+Exactly one of each scenario,PASS,
+Source ID format,PASS,
+Sample ID format,PASS,
+Clean copies match reference,PASS,
+Binary labels match differences,PASS,
+Changed value counts,PASS,
+Scenario labels,PASS,
+Overlapping observation consistency,PASS,
+All observation timestamps exist in original snapshots,PASS,
+Trajectory partition mapping,PASS,
+Source partition isolation,PASS,
+Observation partition isolation,PASS,
+Exported counts agree,PASS,
+Measurement severity,REVIEW,Synthetic settings are not calibrated to field instrumentation.
+Classification shortcuts,REVIEW,Numerical resolution and noise signatures may be predictive without learning grid physics; classification performance alone is not evidence of cyberattack detection.
+Empirical realism,REVIEW,"No independent utility measurement comparison; labels indicate corruption, not malicious intent."
+Effective sample size,REVIEW,1303 paired windows from 5 trajectories; overlapping windows are dependent.
+train: finite nonempty tensors,PASS,"(2343, 4, 33)"
+train: both classes,PASS,
+validation: finite nonempty tensors,PASS,"(777, 4, 33)"
+validation: both classes,PASS,
+test: finite nonempty tensors,PASS,"(789, 4, 33)"
+test: both classes,PASS,
+Clean-only training available,PASS,
+Evaluation prevalence,REVIEW,Test corruption fraction 0.667; not representative of field prevalence.
+Generalization,REVIEW,One held-out trajectory and the same scenario families as training; no unseen-family or field generalization claim.

@@ -1,0 +1,4 @@
+split,clean,measurement_uncertainty,reduced_precision
+test,263,263,263
+train,781,781,781
+validation,259,259,259
