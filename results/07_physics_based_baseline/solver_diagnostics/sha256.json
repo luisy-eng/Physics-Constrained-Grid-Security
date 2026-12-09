@@ -1,0 +1,8 @@
+{
+  "scenario_audit.csv": "f283661c7e6e1ee052073c57e51926406774705335f6e21aa95555f73495d91f",
+  "scenario_summary.csv": "a8f9fec678f11ac67a2f30415f240828ce004438c8e869940c4e2be35dbbb5ec",
+  "solver_comparison.csv": "478e1d1811b544a5d722d63299294f2938324f07ab8d5923dad5ab4d0ae742b8",
+  "summary.json": "22a94eb65af81815447fe4e811c59dacacca9f8f0df9cdae8b75ef4be8b0978a",
+  "svd_pilot.csv": "081c818d68ead7ce05e3c2dac80294ac8fba457b73f58f0afe7a312340291aac",
+  "warm_start_pilot.csv": "7cff29f90f87cc352036bdbef433db94d894004ceccfe223e5dce4882f0f7afa"
+}

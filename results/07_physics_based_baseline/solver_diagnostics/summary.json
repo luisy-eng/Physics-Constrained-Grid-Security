@@ -1,0 +1,11 @@
+{
+  "unique_snapshots": 813,
+  "original_successes": 489,
+  "svd_accepted": 722,
+  "combined_accepted": 731,
+  "remaining_unresolved": 82,
+  "original_condition_number": 111120.58934399154,
+  "preconditioned_condition_number": 15.39837831558812,
+  "test_scored": false,
+  "detection_qualified": false
+}
