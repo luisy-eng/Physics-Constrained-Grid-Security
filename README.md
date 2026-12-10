@@ -1,167 +1,93 @@
 # Physics-Constrained Grid Security
 
-## Research Overview
+Independent graduate research in electrical and computer engineering at the University of Hawaii at Manoa, informed by broader STRATOS research objectives. This project investigates how explicit electrical laws, statistical uncertainty, temporal information and trusted measurements can support reliable anomaly detection and, ultimately, adversarial robustness and mitigation in power systems.
 
-This repository investigates the effectiveness, limitations, and design of physics-constrained artificial intelligence for power-system security.
+**Current checkpoint: Notebook 09D completed; Notebook 10 (architectural ablation) paused.** The M4 architectures are independent alternatives, not an ensemble or a finalized operational detector.
 
-The broader research objective is to understand how physical laws, statistical uncertainty, temporal information, and trusted measurements can contribute to reliable anomaly detection, adversarial robustness, and measurement mitigation in scientific and energy systems.
+## Start here
 
-The research is independently developed and informed by broader STRATOS research objectives.
+| Area | Documentation |
+|---|---|
+| Research history and motivation | [Historical research](research/README.md) · [CAPIN](research/CAPIN/README.md) |
+| Reproduce current experiments | [Notebook index](notebooks/README.md) · [Archive guide](data/archives/README.md) |
+| Understand the data | [Data](data/README.md) · [Generated](data/generated/README.md) · [Anomalies](data/anomalies/README.md) · [Processed](data/processed/README.md) |
+| Understand architectures | [Models](models/README.md) |
+| Inspect findings | [Results](results/README.md) |
+| Other project resources | [Experiments](experiments/README.md) · [Documentation](docs/README.md) · [References](references/README.md) |
 
-## Research Objectives
+## Research questions
 
-1. Understand the limitations of existing physics-informed detection architectures.
-2. Distinguish physics-derived statistical features from explicit physical constraints.
-3. Develop independent mathematical, neural, and predictive physical architectures.
-4. Investigate the fundamental limitations of physical consistency and temporal information.
-5. Characterize robustness under measurement uncertainty and changing operating conditions.
-6. Determine the additional information necessary for reliable adversarial detection and mitigation.
-7. Minimize architectural complexity and computational requirements without sacrificing meaningful security capabilities.
+1. Do existing physics-informed detectors enforce physical laws, or primarily exploit statistical representations?
+2. Which electrical constraints and representations improve discrimination, and under what uncertainty and operating conditions?
+3. When are legitimate and physically consistent anomalous measurements indistinguishable?
+4. What are the respective contributions of mathematical, neural and predictive physical references?
+5. What additional trusted information is necessary, and how can complexity be minimized without sacrificing useful capabilities?
 
-## Historical Research
+## Historical research
 
-### CAPIN Architecture Investigation
+The [CAPIN investigation](research/CAPIN/README.md) includes a reproduction of the original architecture, neural/tree ablations, electrical feature tests, topology-aware checks, and external IEEE14 classification and replay experiments. Known-answer three-bus tests distinguished physical proxies from actual conservation equations. The external dataset contained approximately 500,000 observations; its protocol differs from the current synthetic dataset. Independent trusted-measurement experiments are preserved locally pending release review. LUMINA/ACOPF security remains a research direction; no LUMINA implementation is included here.
 
-Analysis and experimental evaluation of the Constraint-Aware Physics-Informed Neural Network (CAPIN).
+## Current architectures
 
-Original implementation: https://github.com/Mmassaoudi-cell/CAPIN
+| Model | Approach | Status |
+|---|---|---|
+| M1 | Supervised statistical classifier | Evaluated |
+| M2 | Normal-only autoencoder | Evaluated |
+| M3-A | Nonlinear physical state estimation | Investigated; solver not qualified |
+| M3-B | Fixed-reference AC consistency projection | Evaluated |
+| M4-A | Adaptive mathematical reference library | Evaluated |
+| M4-B | Neural encoder with explicit AC decoder and residual projection | Evaluated |
+| M4-C | History-based prediction with explicit physical consistency scoring | Evaluated |
 
-Historical investigations include:
+## Selected findings
 
-- Original architecture reproduction.
-- Neural versus tree-based classifier ablation.
-- Physics feature analysis.
-- Constraint weighting.
-- AC-derived electrical features.
-- Coupled physical relationships.
-- Topology-aware measurement relationships.
+Historical CAPIN ablation: full and tree-only AUROC were both 0.9753 to reported precision; neural-only AUROC was 0.7146 ([results](research/CAPIN/results/full_capin_run/ablation.csv)). In external IEEE14, the adapted CAPIN ensemble detected 0.288% of replay observations despite strong performance on other behaviors ([summary](research/CAPIN/results/ieee14_capin_organized/capin_ieee14_20261120_152730/RESULTS_SUMMARY.md)). These are distinct experiments, not directly comparable with M4.
 
-The original experimental results indicated that the tree branch dominated classification performance in the evaluated CAPIN configuration.
+Notebook 09D compares final-snapshot scores on six additional simulated development trajectories (1,502 eligible windows). At zero background noise and 0.05 MW additional synthetic corruption, the physical rules below achieve AUROC 1.0 and recall 100% under frozen calibration. This is not a security guarantee.
 
-### External IEEE 14-Bus Research
+| Rule | False-positive rate |
+|---|---:|
+| Fixed physical | 7.99% |
+| M4-A Euclidean | 2.46% |
+| M4-A shared covariance | 1.86% |
+| M4-B shared covariance | 4.77% |
+| M4-C shared covariance | 5.59% |
 
-Historical experiments using an external dataset containing approximately 500,000 observations.
+At 0.05 MW heterogeneous background noise, M4-A shared covariance has 100% false-positive rate with frozen nominal calibration. Under condition-specific calibration (including covariance estimation using representative benign data), AUROC is 0.7907, recall 37.84%, and FPR 4.84%. Calibration generalization remains unresolved. See the [09D reproduction summary](results/09D_M4_comparison/reproduction/noise_summary.csv) and [results guide](results/README.md).
 
-Investigations include:
+## Roadmap
 
-- CAPIN adaptation and retraining.
-- Raw and physics-derived measurement representations.
-- Temporal feature engineering.
-- Held-out attack-family evaluation.
-- Replay detection.
-- Extended historical-context experiments.
+| Notebook | Investigation | Status |
+|---|---|---|
+| 01–04 | Generation, validation, anomaly construction and qualification | Completed |
+| 05–05B | Supervised baseline and diagnostics | Completed |
+| 06 | Normal-only learning | Completed |
+| 07A–07C | Observability, nonlinear solver experiments, non-iterative projection | Investigated / evaluated |
+| 08–08B | Baseline comparison and physical robustness | Completed |
+| 09A–09A2 | Adaptive mathematical detector | Completed |
+| 09B–09B2 | Neural reconstruction and residual decomposition | Completed |
+| 09C–09C2 | Predictive physics and temporal consistency | Completed |
+| 09D | Matched architecture comparison | Completed |
+| 10 | Architectural ablation | Paused |
+| 11 | Extended anomaly evaluation | Planned |
+| 12+ | Controlled adversarial evaluation and mitigation | Planned |
 
-Increasing historical window length alone did not meaningfully improve replay discrimination. Explicit historical matching provided additional information under the evaluated dataset conditions.
+See the [complete notebook index](notebooks/README.md) for exact filenames, input archives and outputs.
 
-### Three-Bus Physical Validation
+## Repository layout and reproducibility
 
-Controlled synthetic electrical experiments investigating:
+- [notebooks/](notebooks/): executable, numbered experiments; CPU Colab is the primary workflow.
+- [models/](models/) and [results/](results/): saved artifacts and evaluated metrics.
+- [data/](data/): simulated datasets, qualification and versioned archives.
+- [research/](research/): historical experiments with distinct protocols.
+- [experiments/](experiments/), [docs/](docs/), [src/](src/), [tests/](tests/), [figures/](figures/), [presentation/](presentation/) and [references/](references/): organizational areas, some currently placeholders.
 
-- Kirchhoff's current law.
-- Ohm's law.
-- Power conservation.
-- Physical measurement consistency.
-- Limitations of engineered physical proxies.
-- The contribution of independent trusted measurements.
+Use the exact input ZIPs and recorded source hashes. Run notebooks in clean runtimes, retain original exports, and save reproductions separately. Dependencies vary by experiment; see [environment guidance](notebooks/README.md#execution-and-environment). Third-party source and external datasets must be obtained separately subject to their licenses. Some historical artifacts remain local pending publication review.
 
-These experiments motivated the transition toward explicit topology-aware physical modeling.
+## Research boundaries
 
-## Current Physics-Constrained Architecture Research
-
-The current research develops independent architectures using simulated IEEE 14-bus electrical operating conditions.
-
-| Model | Architecture                            | Status       |
-| ----- | --------------------------------------- | ------------ |
-| M1    | Supervised statistical classification   | Evaluated    |
-| M2    | Normal-only autoencoder                 | Evaluated    |
-| M3-A  | Nonlinear physical state estimation     | Investigated |
-| M3-B  | Non-iterative physical projection       | Evaluated    |
-| M4-A  | Adaptive mathematical physical detector | Evaluated    |
-| M4-B  | Physics-constrained neural detector     | Evaluated    |
-| M4-C  | Predictive physical detector            | Evaluated    |
-
-The M4 architectures are evaluated independently rather than combined into an ensemble.
-
-## Experimental Roadmap
-
-| Notebook | Investigation                                    | Status       |
-| -------- | ------------------------------------------------ | ------------ |
-| 01       | IEEE14 data generation                           | Completed    |
-| 02       | Data validation                                  | Completed    |
-| 03       | Measurement anomaly generation                   | Completed    |
-| 04       | Anomaly qualification                            | Completed    |
-| 05–05B   | Supervised baseline and diagnostics              | Completed    |
-| 06       | Normal-only learning                             | Completed    |
-| 07A      | Physical observability                           | Completed    |
-| 07B      | Nonlinear physical state estimation              | Investigated |
-| 07C      | Non-iterative physical projection                | Completed    |
-| 08       | Baseline comparison                              | Completed    |
-| 08B      | Physical detector robustness                     | Completed    |
-| 09A–09A2 | Adaptive mathematical architecture               | Completed    |
-| 09B–09B2 | Physics-constrained neural architecture          | Completed    |
-| 09C–09C2 | Predictive physics architecture                  | Completed    |
-| 09D      | Matched architectural comparison                 | Completed    |
-| 10       | Architectural ablation studies                   | Paused       |
-| 11       | Extended anomaly evaluation                      | Planned      |
-| 12+      | Controlled adversarial evaluation and mitigation | Planned      |
-
-## Selected Preliminary Findings
-
-- Physics-derived features can improve statistical discrimination, but they do not necessarily enforce physical laws.
-- Explicit physical projection provides useful information for identifying inconsistent measurements.
-- Adaptive physical references can reduce false-positive rates.
-- Covariance-aware scoring can improve discrimination under heterogeneous measurement uncertainty.
-- Increased neural complexity does not inherently improve physical anomaly detection.
-- Temporal prediction errors can be sensitive to legitimate electrical operating changes.
-- Physical consistency alone cannot establish whether an observation is legitimate or malicious.
-- Independent trusted information may be necessary to resolve otherwise indistinguishable conditions.
-- Calibration robustness under changing measurement uncertainty remains an unresolved challenge.
-
-These findings are specific to the respective experimental conditions and are not claims of operational security or certified robustness.
-
-## Repository Structure
-
-```text
-Physics-Constrained-Grid-Security/
-├── notebooks/       Current numbered experiments
-├── models/          Model parameters and configurations
-├── data/            Generated datasets and experimental archives
-├── results/         Current experimental results
-├── research/        Historical research materials
-│   └── CAPIN/       CAPIN and associated investigations
-├── docs/            Research documentation
-├── experiments/     Experimental organization
-├── src/             Shared implementation
-├── tests/           Implementation validation
-├── figures/         Research visualizations
-├── presentation/    Academic presentation materials
-└── references/      Research literature and references
-```
-
-Additional historical documentation and research prototypes are maintained locally pending publication review.
-
-## Reproducibility
-
-The current research preserves experimental notebooks, configuration files, model parameters, evaluation results, source fingerprints, and integrity manifests where available.
-
-Historical experiments are retained separately because their datasets, evaluation protocols, and assumptions differ from the current architecture-development experiments.
-
-Third-party source code and externally distributed datasets must be obtained from their original sources, subject to applicable licensing and access requirements.
-
-## Research Boundaries
-
-The current M1–M4 experiments investigate simulated measurement anomalies, electrical consistency, uncertainty, and operating-condition generalization.
-
-Historical attack-classification experiments are distinct from the current anomaly-detection experiments.
-
-The current architectures have not yet undergone controlled adversarial evaluation. The original reserved test trajectory remains unscored.
-
-This repository represents ongoing academic research, not an operational security system or an official STRATOS project deliverable.
+Current M1–M4 experiments concern synthetic measurement-quality anomalies and electrical consistency, not validated attacks. Trajectory 4 remains reserved and unscored. Trajectories 100–105 are additional development data, not a final test set. Overlapping windows, a fixed simulated grid and repeated development use limit inference. Local physical consistency does not establish legitimate intent, full nonlinear feasibility, or certified robustness. This is an academic research repository, not an operational security system or official STRATOS deliverable.
 
 ## Author
 
-Luis Hernandez
-
-University of Hawaii at Manoa
-
-Electrical and Computer Engineering
+Luis Hernandez — Electrical and Computer Engineering, University of Hawaii at Manoa.

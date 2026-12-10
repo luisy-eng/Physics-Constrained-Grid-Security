@@ -3,7 +3,7 @@
 **Version:** 1.0 (pilot baseline)  
 **Status:** Qualified for controlled synthetic experiments; empirical realism not certified.
 
-This directory contains attack-free, noise-free electrical measurements generated from the IEEE 14-bus benchmark using pandapower. The purpose is to provide a reproducible baseline for power-system research. No attacks, measurement corruption, or attack labels are included.
+The original generated dataset contains attack-free, noise-free electrical measurements from the IEEE 14-bus benchmark using pandapower. This directory also contains separately labeled synthetic measurement-quality anomalies, additional development trajectories and experiment archives. The original clean dataset has no attack labels or corruption. The labeled pilot is not a validated cyberattack dataset.
 
 ## 1. Directory organization
 
@@ -158,3 +158,19 @@ The pilot export records Python 3.13.18, numpy 2.4.6, pandas 2.2.3 and pandapowe
 - Generator ramping, transient dynamics, contingencies and measurement noise are outside the current scope.
 
 The current pilot is sufficient for implementation, debugging and controlled proof-of-concept experiments. Increase trajectory count only when additional experimental coverage is needed, and requalify each new dataset release.
+
+## 9. Later dataset releases and evaluation partitions
+
+The original pilot sections above describe Notebook 01 and its original qualification. Later experiments do not overwrite that pilot. See [generated data](generated/README.md), [labeled anomaly data](anomalies/README.md), [independent development data](processed/README.md) and [archive inventory](archives/README.md).
+
+| Trajectory IDs | Original baseline | M4 development |
+|---|---|---|
+| 0–1 | Training | Fit |
+| 2 | Training | Calibration |
+| 3 | Validation | Development |
+| 4 | Reserved test | Reserved test (unscored) |
+| 100–105 | Not present | Additional development (09C2/09D) |
+
+Notebook 09C2 generated six additional trajectories on the same simulated grid, with 1,616 accepted snapshots; 09D used 1,502 complete four-observation windows. These are development data, not an independent final test. The M4 split and scoring horizon are specified per notebook; do not assume all M3/M4 configurations score the same number of observations. See [notebook index](../notebooks/README.md).
+
+The anomaly pilot contains 1,303 clean windows and two paired variants per clean window (3,909 rows total); the original label split remains part of its provenance. Later controlled noise studies are separate experiments, not additional rows of that pilot. Some source ZIP hashes differ between original and reproduction environments; preserve and report the exact source hashes and numerical operator checks rather than treating different archives as byte-identical.
