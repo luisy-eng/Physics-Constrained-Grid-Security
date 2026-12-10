@@ -1,0 +1,4 @@
+scenario,max_ohm_V,max_kcl_A,abs_kvl_V,abs_power_W,ohm_12_V,ohm_23_V,ohm_13_V,kcl_bus1_A,kcl_bus2_A,kcl_bus3_A,kvl_loop_V,power_balance_W
+valid,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+single_sensor_change,2.0,1.0,2.0,10.0,-2.0,0.0,0.0,-1.0,1.0,0.0,2.0,-10.0
+coordinated_consistent_change,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

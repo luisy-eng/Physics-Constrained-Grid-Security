@@ -1,0 +1,32 @@
+class_id,description,family,target,behavior,samples,alarm_rate,seen_in_training
+0,normal,normal,normal,normal,30043,9.985687181706221e-05,True
+1,additive | random_node | step,additive,random_node,step,1521,1.0,True
+2,additive | random_node | ramp,additive,random_node,ramp,1445,1.0,True
+3,additive | random_node | pulse,additive,random_node,pulse,1568,1.0,True
+4,additive | random_node | random,additive,random_node,random,1462,1.0,True
+5,additive | random_node | replay,additive,random_node,replay,1530,0.00261437908496732,True
+6,additive | vulnerable_node | step,additive,vulnerable_node,step,1481,1.0,True
+7,additive | vulnerable_node | ramp,additive,vulnerable_node,ramp,1445,1.0,True
+8,additive | vulnerable_node | pulse,additive,vulnerable_node,pulse,1494,1.0,True
+9,additive | vulnerable_node | random,additive,vulnerable_node,random,1479,1.0,True
+10,additive | vulnerable_node | replay,additive,vulnerable_node,replay,1533,0.002609262883235486,True
+11,deductive | random_node | step,deductive,random_node,step,1520,1.0,True
+12,deductive | random_node | ramp,deductive,random_node,ramp,1473,1.0,True
+13,deductive | random_node | pulse,deductive,random_node,pulse,1498,1.0,True
+14,deductive | random_node | random,deductive,random_node,random,1545,1.0,True
+15,deductive | random_node | replay,deductive,random_node,replay,1447,0.0027643400138217,True
+16,deductive | vulnerable_node | step,deductive,vulnerable_node,step,1498,1.0,True
+17,deductive | vulnerable_node | ramp,deductive,vulnerable_node,ramp,1540,1.0,True
+18,deductive | vulnerable_node | pulse,deductive,vulnerable_node,pulse,1528,1.0,True
+19,deductive | vulnerable_node | random,deductive,vulnerable_node,random,1506,1.0,True
+20,deductive | vulnerable_node | replay,deductive,vulnerable_node,replay,1521,0.0039447731755424065,True
+21,combined | random_node | step,combined,random_node,step,1481,1.0,True
+22,combined | random_node | ramp,combined,random_node,ramp,1458,1.0,True
+23,combined | random_node | pulse,combined,random_node,pulse,1458,1.0,True
+24,combined | random_node | random,combined,random_node,random,1503,1.0,True
+25,combined | random_node | replay,combined,random_node,replay,1491,0.002012072434607646,True
+26,combined | vulnerable_node | step,combined,vulnerable_node,step,1513,1.0,True
+27,combined | vulnerable_node | ramp,combined,vulnerable_node,ramp,1457,1.0,True
+28,combined | vulnerable_node | pulse,combined,vulnerable_node,pulse,1553,1.0,True
+29,combined | vulnerable_node | random,combined,vulnerable_node,random,1485,1.0,True
+30,combined | vulnerable_node | replay,combined,vulnerable_node,replay,1521,0.003287310979618672,True

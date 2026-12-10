@@ -1,0 +1,43 @@
+{
+  "split_seed": 2026,
+  "angle_unit_assumption": "degrees",
+  "sample_counts": {
+    "train": 50204,
+    "val": 12551,
+    "test": 15622
+  },
+  "train_source_files": [
+    "data1",
+    "data10",
+    "data11",
+    "data12",
+    "data13",
+    "data14",
+    "data15",
+    "data2",
+    "data3",
+    "data4",
+    "data5",
+    "data7"
+  ],
+  "test_source_files": [
+    "data6",
+    "data8",
+    "data9"
+  ],
+  "features": {
+    "original": 70,
+    "v2": 108,
+    "coupled_extension": 38
+  },
+  "calibration": "95th percentile of each atomic residual on training Natural rows only, min scale 1e-6",
+  "model": "ExtraTreesClassifier(n_estimators=80, min_samples_leaf=3, class_weight=balanced, n_jobs=-1)",
+  "nonclaims": [
+    "Coupled features are cross-representation consistency checks, not full network KCL/KVL.",
+    "The phase/sequence power magnitude bound is a necessary inequality only.",
+    "No verified line/bus topology, independent grid state, or spoofing ground truth is used.",
+    "P/Q and sequence identities assume synchronized, compatible measurement channels and angle conventions.",
+    "Normal-labeled data contain natural disturbances; false alarms cannot be inferred from physics alone.",
+    "Single-split gains are exploratory; this held-out test set has already been inspected."
+  ]
+}

@@ -1,0 +1,2 @@
+model,samples,normal,attack,accuracy,precision,recall,f1,roc_auc,pr_auc,fpr,fnr,tn,fp,fn,tp,threshold,train_time_sec
+Full CAPIN,15676,4543,11133,0.9175,0.9542,0.9284,0.9411,0.9753,0.9894,0.1092,0.0716,4047,496,797,10336,0.66,21.21

@@ -1,0 +1,6 @@
+group,samples,estimated_detected,detection_rate,categories,categories_seen_in_training
+pulse,9099,9099,1.0,6,6
+ramp,8818,8818,1.0,6,6
+random,8980,8980,1.0,6,6
+replay,9043,26,0.0028751520513104058,6,6
+step,9014,9014,1.0,6,6

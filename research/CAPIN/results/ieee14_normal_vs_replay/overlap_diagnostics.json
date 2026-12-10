@@ -1,0 +1,11 @@
+{
+  "test_exact_current_vector_overlap": {
+    "n_normal": 30043,
+    "n_replay": 9043,
+    "replay_vectors_exactly_equal_to_a_normal_vector": 3551,
+    "replay_fraction_exactly_equal_to_a_normal_vector": 0.3926794205462789,
+    "unique_normal_vectors": 30043,
+    "unique_replay_vectors": 8525,
+    "note": "Exact float32 vector equality across groups, not a temporal replay-origin test"
+  }
+}

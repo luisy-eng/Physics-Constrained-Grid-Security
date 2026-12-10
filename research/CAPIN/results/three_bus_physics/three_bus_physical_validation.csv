@@ -1,0 +1,7 @@
+sensor_mode,scenario,description,true_ohm_max_abs_V,true_kcl_max_abs_A,true_power_error_abs_W,injected_power_W,branch_losses_W,true_physically_consistent,capin_kcl_proxy,capin_ohm_proxy,capin_power_dispersion
+branch_drop,valid_baseline,"Ohm, KCL and real power conservation all satisfied",0.0,0.0,0.0,32.0,32.0,True,0.9999999995,0.0,0.4330127018516244
+branch_drop,corrupted_I12,I12 changed from 2 to 3 A; bus voltages and injections held fixed,2.0,1.0,10.0,32.0,42.0,False,0.9999999995555555,0.166666666625,0.33333333330555553
+branch_drop,valid_common_shift,All bus voltages shifted by +5 V; branch drops unchanged,0.0,0.0,0.0,32.0,32.0,True,0.9999999995,0.0,0.4330127018516244
+bus_voltage,valid_baseline,"Ohm, KCL and real power conservation all satisfied",0.0,0.0,0.0,32.0,32.0,True,0.9999999995,0.3777777777325926,0.26646935499522334
+bus_voltage,corrupted_I12,I12 changed from 2 to 3 A; bus voltages and injections held fixed,2.0,1.0,10.0,32.0,42.0,False,0.9999999995555555,0.3111111110725926,0.4363790083165843
+bus_voltage,valid_common_shift,All bus voltages shifted by +5 V; branch drops unchanged,0.0,0.0,0.0,32.0,32.0,True,0.9999999995,0.6121212120752616,0.1689805665859034

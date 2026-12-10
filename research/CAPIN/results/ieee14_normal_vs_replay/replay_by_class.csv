@@ -1,0 +1,29 @@
+configuration,class_id,type,n,replay_recall,false_alarm_rate
+Current only (t0),0,normal,30043,,0.05032786339579935
+Current only (t0),5,replay,1530,0.05751633986928104,
+Current only (t0),10,replay,1533,0.056099151989562945,
+Current only (t0),15,replay,1447,0.04284727021423635,
+Current only (t0),20,replay,1521,0.05391190006574622,
+Current only (t0),25,replay,1491,0.05499664654594232,
+Current only (t0),30,replay,1521,0.05391190006574622,
+Four-step history,0,normal,30043,,0.05309057018273808
+Four-step history,5,replay,1530,0.05947712418300653,
+Four-step history,10,replay,1533,0.04500978473581213,
+Four-step history,15,replay,1447,0.05390463026952315,
+Four-step history,20,replay,1521,0.055226824457593686,
+Four-step history,25,replay,1491,0.043594902749832326,
+Four-step history,30,replay,1521,0.05456936226166995,
+History + temporal changes,0,normal,30043,,0.05102686149851879
+History + temporal changes,5,replay,1530,0.0542483660130719,
+History + temporal changes,10,replay,1533,0.0410958904109589,
+History + temporal changes,15,replay,1447,0.04768486523842433,
+History + temporal changes,20,replay,1521,0.044707429322813935,
+History + temporal changes,25,replay,1491,0.04493628437290409,
+History + temporal changes,30,replay,1521,0.05062458908612755,
+History + temporal + candidate balance,0,normal,30043,,0.050827147754884665
+History + temporal + candidate balance,5,replay,1530,0.050980392156862744,
+History + temporal + candidate balance,10,replay,1533,0.04827136333985649,
+History + temporal + candidate balance,15,replay,1447,0.055286800276434005,
+History + temporal + candidate balance,20,replay,1521,0.05654174884944116,
+History + temporal + candidate balance,25,replay,1491,0.04426559356136821,
+History + temporal + candidate balance,30,replay,1521,0.047337278106508875,

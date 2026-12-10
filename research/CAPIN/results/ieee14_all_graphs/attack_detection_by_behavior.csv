@@ -1,0 +1,51 @@
+experiment,configuration,behavior,test_attacks,detected_estimate,recall
+Extra Trees — replay holdout,Raw + CAPIN-style temporal,Pulse,9099,9099.0,1.0
+Extra Trees — replay holdout,Raw + CAPIN-style temporal,Ramp,8818,8818.0,1.0
+Extra Trees — replay holdout,Raw + CAPIN-style temporal,Random,8980,8979.0,0.9998886414253898
+Extra Trees — replay holdout,Raw + CAPIN-style temporal,Replay,9043,0.9999999999999478,0.00011058277120424061
+Extra Trees — replay holdout,Raw + CAPIN-style temporal,Step,9014,9014.0,1.0
+Extra Trees — replay holdout,Raw + candidate bus balance,Pulse,9099,9099.0,1.0
+Extra Trees — replay holdout,Raw + candidate bus balance,Ramp,8818,8818.0,1.0
+Extra Trees — replay holdout,Raw + candidate bus balance,Random,8980,8980.0,1.0
+Extra Trees — replay holdout,Raw + candidate bus balance,Replay,9043,2.9999999999998592,0.00033174831361272355
+Extra Trees — replay holdout,Raw + candidate bus balance,Step,9014,9014.0,1.0
+Extra Trees — replay holdout,Raw + temporal + bus balance,Pulse,9099,9099.0,1.0
+Extra Trees — replay holdout,Raw + temporal + bus balance,Ramp,8818,8818.0,1.0
+Extra Trees — replay holdout,Raw + temporal + bus balance,Random,8980,8980.0,1.0
+Extra Trees — replay holdout,Raw + temporal + bus balance,Replay,9043,0.9999999999999637,0.00011058277120424236
+Extra Trees — replay holdout,Raw + temporal + bus balance,Step,9014,9014.0,1.0
+Extra Trees — replay holdout,Raw ML,Pulse,9099,9099.0,1.0
+Extra Trees — replay holdout,Raw ML,Ramp,8818,8818.0,1.0
+Extra Trees — replay holdout,Raw ML,Random,8980,8979.0,0.9998886414253898
+Extra Trees — replay holdout,Raw ML,Replay,9043,0.0,0.0
+Extra Trees — replay holdout,Raw ML,Step,9014,9014.0,1.0
+Extra Trees — combined holdout,Raw + CAPIN-style temporal,Pulse,9099,9099.0,1.0
+Extra Trees — combined holdout,Raw + CAPIN-style temporal,Ramp,8818,8818.0,1.0
+Extra Trees — combined holdout,Raw + CAPIN-style temporal,Random,8980,8976.0,0.999554565701559
+Extra Trees — combined holdout,Raw + CAPIN-style temporal,Replay,9043,20.99999999999964,0.002322238195289134
+Extra Trees — combined holdout,Raw + CAPIN-style temporal,Step,9014,9014.0,1.0
+Extra Trees — combined holdout,Raw + candidate bus balance,Pulse,9099,9099.0,1.0
+Extra Trees — combined holdout,Raw + candidate bus balance,Ramp,8818,8818.0,1.0
+Extra Trees — combined holdout,Raw + candidate bus balance,Random,8980,8980.0,1.0
+Extra Trees — combined holdout,Raw + candidate bus balance,Replay,9043,9.999999999999606,0.0011058277120424202
+Extra Trees — combined holdout,Raw + candidate bus balance,Step,9014,9014.0,1.0
+Extra Trees — combined holdout,Raw + temporal + bus balance,Pulse,9099,9099.0,1.0
+Extra Trees — combined holdout,Raw + temporal + bus balance,Ramp,8818,8818.0,1.0
+Extra Trees — combined holdout,Raw + temporal + bus balance,Random,8980,8980.0,1.0
+Extra Trees — combined holdout,Raw + temporal + bus balance,Replay,9043,19.999999999999474,0.0022116554240848695
+Extra Trees — combined holdout,Raw + temporal + bus balance,Step,9014,9013.0,0.9998890614599512
+Extra Trees — combined holdout,Raw ML,Pulse,9099,9099.0,1.0
+Extra Trees — combined holdout,Raw ML,Ramp,8818,8818.0,1.0
+Extra Trees — combined holdout,Raw ML,Random,8980,8975.0,0.9994432071269488
+Extra Trees — combined holdout,Raw ML,Replay,9043,0.9999999999998904,0.00011058277120423426
+Extra Trees — combined holdout,Raw ML,Step,9014,9014.0,1.0
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Pulse,9099,9099.0,1.0
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Ramp,8818,8818.0,1.0
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Random,8980,8980.0,1.0
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Replay,9043,25.99999999999965,0.002875152051310367
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Step,9014,9014.0,1.0
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Pulse,9099,9099.0,1.0
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Ramp,8818,8818.0,1.0
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Random,8980,8980.0,1.0
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Replay,9043,25.99999999999965,0.002875152051310367
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Step,9014,9014.0,1.0

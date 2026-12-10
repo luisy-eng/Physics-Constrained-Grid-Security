@@ -1,0 +1,101 @@
+configuration,rank,feature,importance
+Current only (t0),1,Flow_4_9,0.032568193476815444
+Current only (t0),2,Flow_13_14,0.032499655588671406
+Current only (t0),3,Inj_8,0.032047980244290404
+Current only (t0),4,Flow_10_11,0.03195182749032414
+Current only (t0),5,Flow_9_14,0.031929805937432526
+Current only (t0),6,Flow_7_8,0.03188546549867754
+Current only (t0),7,Flow_4_7,0.03177553931210212
+Current only (t0),8,Flow_6_11,0.03156792041193011
+Current only (t0),9,Inj_14,0.031423036112789834
+Current only (t0),10,Flow_5_6,0.031405572337647264
+Current only (t0),11,Flow_1_5,0.03116689925592189
+Current only (t0),12,Inj_11,0.031018989973918394
+Current only (t0),13,Flow_6_12,0.031015824043745085
+Current only (t0),14,Flow_2_3,0.030816993172235043
+Current only (t0),15,Flow_7_9,0.030646093955665813
+Current only (t0),16,Flow_1_2,0.030538618481491312
+Current only (t0),17,Inj_12,0.03053108582712953
+Current only (t0),18,Inj_3,0.030447988945342067
+Current only (t0),19,Flow_3_4,0.03016779685991119
+Current only (t0),20,Flow_12_13,0.03000575342630123
+Current only (t0),21,Inj_13,0.02995866064152418
+Current only (t0),22,Flow_6_13,0.02971669596762179
+Current only (t0),23,Inj_10,0.029695501803102483
+Current only (t0),24,Flow_9_10,0.029690236428351342
+Current only (t0),25,Inj_7,0.029549034380573894
+Four-step history,1,Flow_13_14_t0,0.013372084284497704
+Four-step history,2,Flow_10_11_t0,0.013311885724007237
+Four-step history,3,Inj_8_t0,0.01316816870954893
+Four-step history,4,Flow_4_7_t0,0.013167782701085798
+Four-step history,5,Flow_6_11_t0,0.013158667098099226
+Four-step history,6,Flow_7_8_t0,0.013145448410338179
+Four-step history,7,Flow_4_9_t0,0.013134018632006255
+Four-step history,8,Flow_9_14_t0,0.01310455830280071
+Four-step history,9,Flow_5_6_t0,0.013014671375266306
+Four-step history,10,Inj_14_t0,0.012949578437879425
+Four-step history,11,Flow_6_12_t0,0.012938709764021016
+Four-step history,12,Inj_11_t0,0.012810049138870678
+Four-step history,13,Flow_1_5_t0,0.01277576580850865
+Four-step history,14,Flow_2_3_t0,0.012735383578266257
+Four-step history,15,Flow_1_2_t0,0.012527850144577222
+Four-step history,16,Flow_7_9_t0,0.012501062476155494
+Four-step history,17,Inj_12_t0,0.012493861883294561
+Four-step history,18,Flow_3_4_t0,0.01245613424141019
+Four-step history,19,Inj_7_t0,0.012428789013733002
+Four-step history,20,Inj_3_t0,0.01236337875550216
+Four-step history,21,Flow_12_13_t0,0.012359541710929137
+Four-step history,22,Inj_13_t0,0.012150788547108353
+Four-step history,23,Inj_6_t0,0.01209848080358211
+Four-step history,24,Flow_6_13_t0,0.012096333688600433
+Four-step history,25,Flow_9_10_t0,0.012044481320300634
+History + temporal changes,1,Flow_13_14_t0,0.009598296305924158
+History + temporal changes,2,Flow_4_9_t0,0.00948423687446106
+History + temporal changes,3,Flow_4_7_t0,0.009400250431141847
+History + temporal changes,4,Flow_9_14_t0,0.00938516974782517
+History + temporal changes,5,Flow_10_11_t0,0.00933328891224713
+History + temporal changes,6,Inj_8_t0,0.009323858809557219
+History + temporal changes,7,Inj_11_t0,0.009319481970094131
+History + temporal changes,8,Flow_7_8_t0,0.009274985229429045
+History + temporal changes,9,Flow_6_11_t0,0.009255503633114944
+History + temporal changes,10,Inj_14_t0,0.009181482709519405
+History + temporal changes,11,Flow_2_3_t0,0.009093806651869474
+History + temporal changes,12,Flow_1_5_t0,0.009030394909455475
+History + temporal changes,13,Flow_5_6_t0,0.008994512994513648
+History + temporal changes,14,Flow_1_2_t0,0.008958106797420345
+History + temporal changes,15,Flow_6_12_t0,0.00893804620689006
+History + temporal changes,16,Flow_3_4_t0,0.008867708239297107
+History + temporal changes,17,Flow_7_9_t0,0.00878910117589888
+History + temporal changes,18,Inj_3_t0,0.008682970997476879
+History + temporal changes,19,Inj_12_t0,0.008650442676362998
+History + temporal changes,20,Inj_7_t0,0.008589463566655844
+History + temporal changes,21,Flow_9_10_t0,0.008577324909742912
+History + temporal changes,22,Flow_12_13_t0,0.008571143378547206
+History + temporal changes,23,Flow_2_5_t0,0.008560984068364991
+History + temporal changes,24,Inj_6_t0,0.008453134867442013
+History + temporal changes,25,Flow_6_13_t0,0.00844441486519986
+History + temporal + candidate balance,1,bus_11_relative_balance_t0,0.0062146749310361205
+History + temporal + candidate balance,2,bus_11_signed_balance_t0,0.006192884968108355
+History + temporal + candidate balance,3,bus_6_signed_balance_t0,0.0061228210339944215
+History + temporal + candidate balance,4,bus_4_signed_balance_t0,0.006108061345886017
+History + temporal + candidate balance,5,bus_10_relative_balance_t0,0.0060702523954212
+History + temporal + candidate balance,6,bus_13_signed_balance_t0,0.006053889518929305
+History + temporal + candidate balance,7,bus_8_signed_balance_t0,0.006043661538591247
+History + temporal + candidate balance,8,bus_2_signed_balance_t0,0.006041608516480753
+History + temporal + candidate balance,9,bus_3_signed_balance_t0,0.006037838890439759
+History + temporal + candidate balance,10,bus_12_relative_balance_t0,0.006035299276181756
+History + temporal + candidate balance,11,bus_6_relative_balance_t0,0.006035087564600087
+History + temporal + candidate balance,12,bus_5_signed_balance_t0,0.006031395368282407
+History + temporal + candidate balance,13,bus_14_relative_balance_t0,0.0060172154106278835
+History + temporal + candidate balance,14,bus_13_relative_balance_t0,0.006015939118230966
+History + temporal + candidate balance,15,bus_9_relative_balance_t0,0.005941315361254257
+History + temporal + candidate balance,16,bus_2_relative_balance_t0,0.005905759882438673
+History + temporal + candidate balance,17,bus_8_relative_balance_t0,0.005905079846896018
+History + temporal + candidate balance,18,bus_3_relative_balance_t0,0.005900651731904667
+History + temporal + candidate balance,19,balance_max_absolute_t0,0.005889249795816827
+History + temporal + candidate balance,20,bus_4_relative_balance_t0,0.005886177714864607
+History + temporal + candidate balance,21,bus_7_relative_balance_t0,0.005877079203055046
+History + temporal + candidate balance,22,bus_9_signed_balance_t0,0.005871594037260578
+History + temporal + candidate balance,23,bus_10_signed_balance_t0,0.005868393079329539
+History + temporal + candidate balance,24,bus_7_signed_balance_t0,0.0058659198232003116
+History + temporal + candidate balance,25,bus_12_signed_balance_t0,0.005853010587589068

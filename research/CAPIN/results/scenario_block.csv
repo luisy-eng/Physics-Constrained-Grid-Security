@@ -1,0 +1,2 @@
+model,samples,normal,attack,accuracy,precision,recall,f1,roc_auc,pr_auc,fpr,fnr,tn,fp,fn,tp,threshold,train_time_sec
+CAPIN (scenario-block),15622,4791,10831,0.5949,0.7539,0.6171,0.6787,0.6239,0.7943,0.4554,0.3829,2609,2182,4147,6684,0.68,20.15

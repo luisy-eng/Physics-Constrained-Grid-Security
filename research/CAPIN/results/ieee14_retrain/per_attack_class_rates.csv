@@ -1,0 +1,125 @@
+configuration,class_id,n,observed_label,attack_alarm_rate,seen_in_training
+Raw ML,0,30043,normal,3.3285623939020734e-05,True
+Raw ML,1,1521,attack,1.0,True
+Raw ML,2,1445,attack,1.0,True
+Raw ML,3,1568,attack,1.0,True
+Raw ML,4,1462,attack,0.9979480164158687,True
+Raw ML,5,1530,attack,0.0,True
+Raw ML,6,1481,attack,1.0,True
+Raw ML,7,1445,attack,1.0,True
+Raw ML,8,1494,attack,1.0,True
+Raw ML,9,1479,attack,1.0,True
+Raw ML,10,1533,attack,0.0006523157208088715,True
+Raw ML,11,1520,attack,1.0,True
+Raw ML,12,1473,attack,1.0,True
+Raw ML,13,1498,attack,1.0,True
+Raw ML,14,1545,attack,1.0,True
+Raw ML,15,1447,attack,0.0,True
+Raw ML,16,1498,attack,1.0,True
+Raw ML,17,1540,attack,1.0,True
+Raw ML,18,1528,attack,1.0,True
+Raw ML,19,1506,attack,1.0,True
+Raw ML,20,1521,attack,0.0,True
+Raw ML,21,1481,attack,1.0,False
+Raw ML,22,1458,attack,1.0,False
+Raw ML,23,1458,attack,1.0,False
+Raw ML,24,1503,attack,0.9986693280106453,False
+Raw ML,25,1491,attack,0.0,False
+Raw ML,26,1513,attack,1.0,False
+Raw ML,27,1457,attack,1.0,False
+Raw ML,28,1553,attack,1.0,False
+Raw ML,29,1485,attack,1.0,False
+Raw ML,30,1521,attack,0.0,False
+Raw + CAPIN-style temporal,0,30043,normal,9.985687181706221e-05,True
+Raw + CAPIN-style temporal,1,1521,attack,1.0,True
+Raw + CAPIN-style temporal,2,1445,attack,1.0,True
+Raw + CAPIN-style temporal,3,1568,attack,1.0,True
+Raw + CAPIN-style temporal,4,1462,attack,0.9986320109439124,True
+Raw + CAPIN-style temporal,5,1530,attack,0.00261437908496732,True
+Raw + CAPIN-style temporal,6,1481,attack,1.0,True
+Raw + CAPIN-style temporal,7,1445,attack,1.0,True
+Raw + CAPIN-style temporal,8,1494,attack,1.0,True
+Raw + CAPIN-style temporal,9,1479,attack,1.0,True
+Raw + CAPIN-style temporal,10,1533,attack,0.001304631441617743,True
+Raw + CAPIN-style temporal,11,1520,attack,1.0,True
+Raw + CAPIN-style temporal,12,1473,attack,1.0,True
+Raw + CAPIN-style temporal,13,1498,attack,1.0,True
+Raw + CAPIN-style temporal,14,1545,attack,1.0,True
+Raw + CAPIN-style temporal,15,1447,attack,0.0027643400138217,True
+Raw + CAPIN-style temporal,16,1498,attack,1.0,True
+Raw + CAPIN-style temporal,17,1540,attack,1.0,True
+Raw + CAPIN-style temporal,18,1528,attack,1.0,True
+Raw + CAPIN-style temporal,19,1506,attack,1.0,True
+Raw + CAPIN-style temporal,20,1521,attack,0.003287310979618672,True
+Raw + CAPIN-style temporal,21,1481,attack,1.0,False
+Raw + CAPIN-style temporal,22,1458,attack,1.0,False
+Raw + CAPIN-style temporal,23,1458,attack,1.0,False
+Raw + CAPIN-style temporal,24,1503,attack,0.9986693280106453,False
+Raw + CAPIN-style temporal,25,1491,attack,0.0013413816230717639,False
+Raw + CAPIN-style temporal,26,1513,attack,1.0,False
+Raw + CAPIN-style temporal,27,1457,attack,1.0,False
+Raw + CAPIN-style temporal,28,1553,attack,1.0,False
+Raw + CAPIN-style temporal,29,1485,attack,1.0,False
+Raw + CAPIN-style temporal,30,1521,attack,0.0026298487836949377,False
+Raw + candidate bus balance,0,30043,normal,0.0001664281196951037,True
+Raw + candidate bus balance,1,1521,attack,1.0,True
+Raw + candidate bus balance,2,1445,attack,1.0,True
+Raw + candidate bus balance,3,1568,attack,1.0,True
+Raw + candidate bus balance,4,1462,attack,1.0,True
+Raw + candidate bus balance,5,1530,attack,0.00196078431372549,True
+Raw + candidate bus balance,6,1481,attack,1.0,True
+Raw + candidate bus balance,7,1445,attack,1.0,True
+Raw + candidate bus balance,8,1494,attack,1.0,True
+Raw + candidate bus balance,9,1479,attack,1.0,True
+Raw + candidate bus balance,10,1533,attack,0.0006523157208088715,True
+Raw + candidate bus balance,11,1520,attack,1.0,True
+Raw + candidate bus balance,12,1473,attack,1.0,True
+Raw + candidate bus balance,13,1498,attack,1.0,True
+Raw + candidate bus balance,14,1545,attack,1.0,True
+Raw + candidate bus balance,15,1447,attack,0.000691085003455425,True
+Raw + candidate bus balance,16,1498,attack,1.0,True
+Raw + candidate bus balance,17,1540,attack,1.0,True
+Raw + candidate bus balance,18,1528,attack,1.0,True
+Raw + candidate bus balance,19,1506,attack,1.0,True
+Raw + candidate bus balance,20,1521,attack,0.0019723865877712033,True
+Raw + candidate bus balance,21,1481,attack,1.0,False
+Raw + candidate bus balance,22,1458,attack,1.0,False
+Raw + candidate bus balance,23,1458,attack,1.0,False
+Raw + candidate bus balance,24,1503,attack,1.0,False
+Raw + candidate bus balance,25,1491,attack,0.0,False
+Raw + candidate bus balance,26,1513,attack,1.0,False
+Raw + candidate bus balance,27,1457,attack,1.0,False
+Raw + candidate bus balance,28,1553,attack,1.0,False
+Raw + candidate bus balance,29,1485,attack,1.0,False
+Raw + candidate bus balance,30,1521,attack,0.0013149243918474688,False
+Raw + temporal + bus balance,0,30043,normal,0.0,True
+Raw + temporal + bus balance,1,1521,attack,1.0,True
+Raw + temporal + bus balance,2,1445,attack,1.0,True
+Raw + temporal + bus balance,3,1568,attack,1.0,True
+Raw + temporal + bus balance,4,1462,attack,1.0,True
+Raw + temporal + bus balance,5,1530,attack,0.00392156862745098,True
+Raw + temporal + bus balance,6,1481,attack,1.0,True
+Raw + temporal + bus balance,7,1445,attack,1.0,True
+Raw + temporal + bus balance,8,1494,attack,1.0,True
+Raw + temporal + bus balance,9,1479,attack,1.0,True
+Raw + temporal + bus balance,10,1533,attack,0.0019569471624266144,True
+Raw + temporal + bus balance,11,1520,attack,1.0,True
+Raw + temporal + bus balance,12,1473,attack,1.0,True
+Raw + temporal + bus balance,13,1498,attack,1.0,True
+Raw + temporal + bus balance,14,1545,attack,1.0,True
+Raw + temporal + bus balance,15,1447,attack,0.00138217000691085,True
+Raw + temporal + bus balance,16,1498,attack,1.0,True
+Raw + temporal + bus balance,17,1540,attack,1.0,True
+Raw + temporal + bus balance,18,1528,attack,1.0,True
+Raw + temporal + bus balance,19,1506,attack,1.0,True
+Raw + temporal + bus balance,20,1521,attack,0.003287310979618672,True
+Raw + temporal + bus balance,21,1481,attack,0.9993247805536799,False
+Raw + temporal + bus balance,22,1458,attack,1.0,False
+Raw + temporal + bus balance,23,1458,attack,1.0,False
+Raw + temporal + bus balance,24,1503,attack,1.0,False
+Raw + temporal + bus balance,25,1491,attack,0.0013413816230717639,False
+Raw + temporal + bus balance,26,1513,attack,1.0,False
+Raw + temporal + bus balance,27,1457,attack,1.0,False
+Raw + temporal + bus balance,28,1553,attack,1.0,False
+Raw + temporal + bus balance,29,1485,attack,1.0,False
+Raw + temporal + bus balance,30,1521,attack,0.0013149243918474688,False

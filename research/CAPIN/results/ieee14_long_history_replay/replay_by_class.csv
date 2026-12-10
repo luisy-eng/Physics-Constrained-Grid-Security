@@ -1,0 +1,31 @@
+configuration,class_id,n,recall
+Baseline: four-step history,5,1530,0.05947712418300653
+Baseline: four-step history,10,1533,0.04500978473581213
+Baseline: four-step history,15,1447,0.05390463026952315
+Baseline: four-step history,20,1521,0.055226824457593686
+Baseline: four-step history,25,1491,0.043594902749832326
+Baseline: four-step history,30,1521,0.05456936226166995
+ML: history + 200-step context,5,1530,0.03202614379084967
+ML: history + 200-step context,10,1533,0.04044357469015003
+ML: history + 200-step context,15,1447,0.035245335176226675
+ML: history + 200-step context,20,1521,0.04339250493096647
+ML: history + 200-step context,25,1491,0.04024144869215292
+ML: history + 200-step context,30,1521,0.04865220249835635
+ML: history + 200-step exact match,5,1530,0.4647058823529412
+ML: history + 200-step exact match,10,1533,0.4703196347031963
+ML: history + 200-step exact match,15,1447,0.46302695231513474
+ML: history + 200-step exact match,20,1521,0.46679815910585143
+ML: history + 200-step exact match,25,1491,0.4460093896713615
+ML: history + 200-step exact match,30,1521,0.43721236028928334
+ML: history + 200-step context + exact match,5,1530,0.4568627450980392
+ML: history + 200-step context + exact match,10,1533,0.4748858447488584
+ML: history + 200-step context + exact match,15,1447,0.47753973738769867
+ML: history + 200-step context + exact match,20,1521,0.47666009204470744
+ML: history + 200-step context + exact match,25,1491,0.4721663313212609
+ML: history + 200-step context + exact match,30,1521,0.44970414201183434
+Rule: exact-match lookup,5,1530,0.426797385620915
+Rule: exact-match lookup,10,1533,0.4344422700587084
+Rule: exact-match lookup,15,1447,0.44367657221838286
+Rule: exact-match lookup,20,1521,0.4365548980933596
+Rule: exact-match lookup,25,1491,0.425888665325285
+Rule: exact-match lookup,30,1521,0.41025641025641024

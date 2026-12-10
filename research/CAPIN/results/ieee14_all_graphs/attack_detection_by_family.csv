@@ -1,0 +1,31 @@
+experiment,configuration,family,test_attacks,detected_estimate,recall
+Extra Trees — replay holdout,Raw + CAPIN-style temporal,Additive,14958,11895.0,0.7952266345768151
+Extra Trees — replay holdout,Raw + CAPIN-style temporal,Combined,14920,11908.0,0.7981233243967828
+Extra Trees — replay holdout,Raw + CAPIN-style temporal,Deductive,15076,12108.0,0.803130803926771
+Extra Trees — replay holdout,Raw + candidate bus balance,Additive,14958,11895.0,0.7952266345768151
+Extra Trees — replay holdout,Raw + candidate bus balance,Combined,14920,11909.0,0.7981903485254692
+Extra Trees — replay holdout,Raw + candidate bus balance,Deductive,15076,12110.0,0.8032634651101088
+Extra Trees — replay holdout,Raw + temporal + bus balance,Additive,14958,11895.0,0.7952266345768151
+Extra Trees — replay holdout,Raw + temporal + bus balance,Combined,14920,11908.0,0.7981233243967828
+Extra Trees — replay holdout,Raw + temporal + bus balance,Deductive,15076,12109.0,0.8031971345184399
+Extra Trees — replay holdout,Raw ML,Additive,14958,11895.0,0.7952266345768151
+Extra Trees — replay holdout,Raw ML,Combined,14920,11907.0,0.7980563002680965
+Extra Trees — replay holdout,Raw ML,Deductive,15076,12108.0,0.803130803926771
+Extra Trees — combined holdout,Raw + CAPIN-style temporal,Additive,14958,11899.0,0.7954940500066854
+Extra Trees — combined holdout,Raw + CAPIN-style temporal,Combined,14920,11912.0,0.7983914209115281
+Extra Trees — combined holdout,Raw + CAPIN-style temporal,Deductive,15076,12117.0,0.803727779251791
+Extra Trees — combined holdout,Raw + candidate bus balance,Additive,14958,11899.0,0.7954940500066854
+Extra Trees — combined holdout,Raw + candidate bus balance,Combined,14920,11910.0,0.7982573726541555
+Extra Trees — combined holdout,Raw + candidate bus balance,Deductive,15076,12112.0,0.8033961262934466
+Extra Trees — combined holdout,Raw + temporal + bus balance,Additive,14958,11904.0,0.7958283192940233
+Extra Trees — combined holdout,Raw + temporal + bus balance,Combined,14920,11911.0,0.7983243967828418
+Extra Trees — combined holdout,Raw + temporal + bus balance,Deductive,15076,12115.0,0.8035951180684532
+Extra Trees — combined holdout,Raw ML,Additive,14958,11893.0,0.7950929268618799
+Extra Trees — combined holdout,Raw ML,Combined,14920,11906.0,0.7979892761394102
+Extra Trees — combined holdout,Raw ML,Deductive,15076,12108.0,0.803130803926771
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Additive,14958,11903.0,0.7957614654365557
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Combined,14920,11916.0,0.7986595174262735
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Deductive,15076,12118.0,0.8037941098434598
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Additive,14958,11903.0,0.7957614654365557
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Combined,14920,11916.0,0.7986595174262735
+"Full CAPIN — ieee14, as-written",Original CAPIN core | ieee14 | as-written,Deductive,15076,12118.0,0.8037941098434598

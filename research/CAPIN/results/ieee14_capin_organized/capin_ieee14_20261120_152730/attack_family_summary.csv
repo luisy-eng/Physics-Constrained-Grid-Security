@@ -1,0 +1,4 @@
+group,samples,estimated_detected,detection_rate,categories,categories_seen_in_training
+additive,14958,11903,0.7957614654365557,10,10
+combined,14920,11916,0.7986595174262735,10,10
+deductive,15076,12118,0.8037941098434598,10,10

@@ -1,0 +1,36 @@
+{
+  "dataset": "./data_external/IEEE14/IEEE14.csv",
+  "n": 500000,
+  "lookback": 200,
+  "windows": [
+    10,
+    30,
+    60,
+    120,
+    200
+  ],
+  "chronological_split": "70/15/15 on whole timeline before normal/replay filtering",
+  "purge_rows": 3,
+  "allow_causal_unlabeled_history_before_test": true,
+  "num_estimators": 60,
+  "seed": 2026,
+  "workers": 4,
+  "target_fpr": 0.05,
+  "one_minute_timestamps_fraction": 1.0,
+  "training_n": 182077,
+  "validation_n": 38919,
+  "test_n": 39086,
+  "selected_classes": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "note": "The 200-step lookback was investigated after examining this dataset: exploratory, not blind external validation.",
+  "note2": "Uses exact float64 equality of 33 channels and previous observed snapshots (including other attack labels); no label information in features.",
+  "note3": "Separate binary ExtraTrees replay benchmark, NOT original four-model CAPIN ensemble.",
+  "note4": "Short-window baseline uses supplied t0-t3; prior matches and long stats use preceding complete-timeline rows only."
+}

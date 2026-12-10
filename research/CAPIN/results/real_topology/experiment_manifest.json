@@ -1,0 +1,46 @@
+{
+  "source": "MSU/ORNL binary CSV, labels Attack vs Natural",
+  "seed": 2026,
+  "train": 50204,
+  "validation": 12551,
+  "test": 15622,
+  "train_blocks": [
+    "data1",
+    "data10",
+    "data11",
+    "data12",
+    "data13",
+    "data14",
+    "data15",
+    "data2",
+    "data3",
+    "data4",
+    "data5",
+    "data7"
+  ],
+  "test_blocks": [
+    "data6",
+    "data8",
+    "data9"
+  ],
+  "line_to_relay_pairs": {
+    "Line1": [
+      1,
+      2
+    ],
+    "Line2": [
+      3,
+      4
+    ]
+  },
+  "phase_angle_assumption": "degrees",
+  "calibration_class": "training Natural only (contains legitimate faults and maintenance)",
+  "limitations": [
+    "Cross-end coefficients estimated from data, not certified line parameters",
+    "No trusted independent sensor or attack provenance",
+    "No measured nodal injection; no true KCL/KVL/AC power-flow verification",
+    "Not a direct evaluation of the synthetic STRATOS detector on real data",
+    "Held-out blocks have been inspected previously; exploratory results only",
+    "If the two-end phasors are not appropriately time-aligned, residuals may not be meaningful"
+  ]
+}
